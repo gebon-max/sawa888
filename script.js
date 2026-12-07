@@ -8,12 +8,12 @@
         logoUrl: 'https://gebon-max.github.io/sawa888/logo.webp',
         bannerUrl: 'https://gebon-max.github.io/sawa888/banner.webp', // Banner Image
         links: {
-            line: 'https://rebrand.ly/sawa888v1'
+            line: 'https://lin.ee/5aim41j' //'https://rebrand.ly/sawa888v1'
         },
         // Master Programmer Enhancements:
         frequency: 'every-load', // Options: 'every-load', 'once-per-session', 'once-per-day'
         debugMode: false,              // Set to true to force show on local development
-        officialDomain: 'https://t.ly/sawa.888'
+        officialDomain: 'https://sawa888link.com/brand' //'https://t.ly/sawa.888'
     };
 
     function shouldRun() {
